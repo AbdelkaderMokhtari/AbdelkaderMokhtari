@@ -1,92 +1,83 @@
 # 👋 Hi, I'm Abdelkader Mokhtari
 
-### Full-Stack Engineer · AI Researcher-in-Training 🇩🇿
+### Full-Stack Engineer · AI Researcher-in-Training
 
-I engineer intelligent software solutions, scalable SaaS platforms, and AI-powered applications.
+I build intelligent software solutions, scalable web applications, and AI-powered tools.
 
-I'm an **M1 Artificial Intelligence Master's student** and a Full-Stack Developer passionate about software engineering, machine learning, and building products that solve real-world problems.
+I'm a Master's student in Artificial Intelligence in Algeria, passionate about software engineering, machine learning, and Natural Language Processing.
 
-Founder of **Nuvarix** — a digital agency focused on AI solutions, web development, and application engineering.
+My goal is to combine strong engineering practices with applied AI research to solve real-world problems.
 
 ---
 
-## 🚀 What I'm Building
+## 🚀 Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| **SmartTap** | Restaurant SaaS with QR menus and mobile ordering | Laravel · SaaS |
-| **EcoCity** | Mobile platform for reporting waste and public infrastructure issues | Flutter · Laravel |
-| **PDF Chatbot** | AI-powered document assistant using Retrieval-Augmented Generation | Python · LLM · RAG |
-| **Email Assistant** | Context-aware AI assistant for drafting email replies | Python · AI APIs |
+| **Smart Restaurant Management SaaS** | Restaurant management platform featuring QR-code digital menus and mobile ordering. | Laravel, PHP, MySQL |
+| **EcoCity** | Mobile platform for reporting waste accumulation and urban infrastructure issues. | Flutter, Laravel |
+| **PDF Chatbot** | AI-powered assistant that answers questions about PDF documents using Retrieval-Augmented Generation (RAG). | Python, AI, RAG |
+| **Email Assistant** | AI-powered tool designed to help users generate and improve email responses. | AI, Web Development |
 
-**Freelance Experience:** 10+ client projects delivered, including dashboards, administration panels, and full-stack platforms.
+---
+
+## 🧠 Research Interests
+
+- Natural Language Processing (NLP)
+- Low-Resource Arabic NLP
+- Algerian Darija Processing
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Machine Learning & Deep Learning
+
+I'm particularly interested in building AI systems that better understand Arabic and Maghrebi languages.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Backend & Development**
+**Backend & APIs**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+`PHP` `Laravel` `Python` `Django` `REST APIs`
 
 **Frontend & Mobile**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+`HTML` `CSS` `JavaScript` `Tailwind CSS` `Flutter` `Dart`
 
-**Database & Tools**
+**Databases & Tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+`MySQL` `Firebase` `Git` `GitHub` `VS Code`
+
+**AI & Machine Learning**
+
+`Machine Learning` `NLP` `LLMs` `RAG`
 
 ---
 
-## 🔬 Research & Interests
+## 📚 Currently Learning
 
-Currently developing my knowledge and practical experience in:
-
-- Artificial Intelligence & Machine Learning
-- Natural Language Processing (NLP)
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Low-Resource Arabic & Algerian Darija NLP
-
-**Long-term goal:** Pursue a fully funded PhD in Artificial Intelligence, specializing in NLP.
+- Advanced Python for AI and research
+- PyTorch and Deep Learning
+- Hugging Face Transformers
+- Arabic NLP and research methodologies
+- Scalable software architecture
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdelkaderMokhtari&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelkaderMokhtari&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbdelkaderMokhtari&show_icons=true&theme=tokyonight&hide_border=true)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AbdelkaderMokhtari&theme=tokyonight&hide_border=true" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelkaderMokhtari&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🌐 Let's Connect
+## 🤝 Let's Connect
 
-- 🌍 **Portfolio:** [abdelkader-mokhtari.netlify.app](https://abdelkader-mokhtari.netlify.app)
-- 📩 **Contact:** [Let's talk](https://abdelkader-mokhtari.netlify.app/pages/contact.html)
-- 🏢 **Agency:** Nuvarix
+- 🌐 **Portfolio:** [abdelkader-mokhtari.netlify.app](https://abdelkader-mokhtari.netlify.app)
+- 💻 **GitHub:** [@AbdelkaderMokhtari](https://github.com/AbdelkaderMokhtari)
+- 📸 **Instagram:** [@nuvarix.ai](https://instagram.com/nuvarix.ai)
 
 ---
 
-<p align="center">
-  <i>"Building today what I want to research tomorrow."</i>
-</p>
-
-<p align="center">
-  🇩🇿 Made with passion in Algeria.
-</p>
+*Building. Learning. Researching. Improving — one project at a time.*
